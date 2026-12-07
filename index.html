@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bake Down by Ishita Mehrotra | Eggless cakes in Lucknow</title>
+<meta name="description" content="Eggless celebration cakes, chai-time bakes and party snacks made with pure butter in Lucknow. Pre-order with 2 days notice.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Pinyon+Script&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--ivory:#f8f1e5;--blue:#c3d6dc;--gold:#b8935a;--goldl:#e8d198;--rose:#d9779b;--sage:#9fb39a;--ink:#2e2624;--glow:#ffe6bd}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--ivory);color:var(--ink);font:400 1.15rem/1.65 'Cormorant Garamond',serif}
+h1,h2,h3{font-weight:600;line-height:1.15}
+.script{font-family:'Pinyon Script',cursive;font-weight:400;color:var(--rose)}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--rose);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 1.25rem}
+/* plaster cornice */
+.cornice{height:20px;background:repeating-linear-gradient(90deg,#eadfca 0 9px,#fbf6ec 9px 18px);border-top:3px solid var(--gold);border-bottom:3px solid var(--gold)}
+nav{position:sticky;top:0;z-index:5;background:var(--ivory);border-bottom:1px solid var(--gold)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:.4rem;padding-bottom:.4rem}
+nav img{height:50px;display:block}
+nav ul{display:flex;gap:1.4rem;list-style:none;padding:0;font:500 .85rem 'Jost',sans-serif;letter-spacing:.12em;text-transform:uppercase}
+nav a{text-decoration:none}nav a:hover{color:var(--rose)}
+/* hero wall with moulded panels */
+.wall{position:relative;text-align:center;padding:3rem 0 3.5rem;overflow:hidden;background:linear-gradient(rgba(248,241,229,.15),rgba(248,241,229,.35)),url(images/patisserie.jpg) center 35%/cover var(--ivory)}.hero-card{max-width:40rem;margin:1.8rem auto 0;padding:1.4rem 1.5rem 1.8rem;background:rgba(248,241,229,.9);border:3px double var(--gold);border-radius:14px;box-shadow:0 10px 24px rgba(40,30,10,.3)}
+.xx{position:absolute;top:1.5rem;bottom:1.5rem;width:15%;border:1px solid var(--gold);box-shadow:inset 0 0 0 7px var(--ivory),inset 0 0 0 8px var(--gold),inset 0 0 0 16px var(--ivory),inset 0 0 0 17px #e3d3b4}
+
+.wall>*{position:relative;z-index:1}
+.chand{width:210px;display:block;margin:0 auto}
+.alcove{width:min(330px,82vw);margin:-.5rem auto 0;padding:4.2rem 1.2rem .6rem;border:4px double var(--gold);border-bottom:0;border-radius:999px 999px 0 0;background:radial-gradient(ellipse at 50% 0,var(--glow),#fff7e8 75%)}
+.alcove{overflow:hidden}.alcove img{width:84%;margin:0 auto;display:block;mix-blend-mode:multiply}nav img{mix-blend-mode:multiply}
+.shelfline{height:10px;background:linear-gradient(#fff,#e6d9c3);width:min(330px,82vw);margin:0 auto;box-shadow:0 5px 8px rgba(80,60,30,.25)}
+.wall h1{font-size:clamp(2.2rem,6vw,3.5rem)}
+.wall p{max-width:34rem;margin:.6rem auto 1.6rem;font-style:italic;font-size:1.3rem}
+.btn{display:inline-block;background:var(--rose);color:#fff;border:0;border-radius:999px;padding:.7rem 1.8rem;font:500 .9rem 'Jost',sans-serif;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;cursor:pointer;box-shadow:0 4px 0 #b05a7c}
+.btn:hover{background:#c8658a}
+.btn:active{transform:translateY(3px);box-shadow:0 1px 0 #b05a7c}
+.btn.alt{background:var(--sage);box-shadow:0 4px 0 #7c9378}
+section{padding:4rem 0}
+h2{font-size:2.4rem;text-align:center}
+.sub{text-align:center;font-style:italic;margin-bottom:2rem}
+.badges{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:center;margin-top:1.4rem}
+.badges span{border:1px solid var(--gold);border-radius:999px;padding:.3rem 1.1rem;font:500 .85rem 'Jost',sans-serif;background:#fffaf0}
+.about p{max-width:38rem;margin:1rem auto;text-align:center}
+/* duck-egg blue panelled wall */
+.blue{background:var(--blue);background-image:linear-gradient(90deg,transparent calc(100% - 1px),rgba(255,255,255,.55) 0);background-size:25% 100%}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:2rem 1.6rem}
+.gallery figure{text-align:center}
+.gallery .frame{padding:9px;background:linear-gradient(135deg,var(--goldl),#a8803f 50%,var(--goldl));border-radius:999px 999px 8px 8px;box-shadow:0 8px 14px rgba(40,50,60,.3)}
+.gallery img{width:100%;aspect-ratio:3/4;object-fit:cover;border:5px solid var(--ivory);border-radius:999px 999px 3px 3px;display:block}
+.gallery figcaption{font-style:italic;margin-top:.6rem;color:#27373d}
+/* marble counter */
+.counter{height:44px;border-top:5px solid var(--gold);background:linear-gradient(115deg,transparent 38%,rgba(120,120,120,.22) 38.5%,transparent 40%),linear-gradient(62deg,transparent 60%,rgba(120,120,120,.18) 60.5%,transparent 62%),linear-gradient(#fbfaf7,#e9e5de);box-shadow:0 6px 10px rgba(0,0,0,.2)}
+.front{height:56px;background:repeating-linear-gradient(90deg,var(--ivory) 0 16px,var(--gold) 16px 17px,var(--ivory) 17px 163px,var(--gold) 163px 164px,var(--ivory) 164px 180px)}
+/* lit shelves */
+.cabinet{max-width:860px;margin:0 auto;padding:4.5rem 1rem 0;border:5px double var(--gold);border-bottom:0;border-radius:240px 240px 0 0;background:radial-gradient(ellipse at 50% 0,var(--glow),#fdf3e2 70%)}
+.icons{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:0 .6rem}
+.icon{background:none;border:0;border-bottom:9px solid #eadfcb;border-radius:0;padding:.8rem .2rem .4rem;margin-bottom:1.2rem;cursor:pointer;font:500 .82rem/1.2 'Jost',sans-serif;text-align:center;color:var(--ink);box-shadow:0 7px 6px -6px rgba(80,60,30,.4);position:relative;transition:transform .15s}
+.icon svg{width:66px;height:66px;display:block;margin:0 auto .3rem;filter:drop-shadow(0 3px 2px rgba(80,60,30,.25))}
+.icon:hover{transform:translateY(-4px)}
+.icon[aria-pressed=true]{background:radial-gradient(circle,#fff 0,rgba(255,255,255,0) 70%);color:#b5456d;border-bottom-color:var(--rose)}
+.icon[aria-pressed=true]::after{content:"\2713";position:absolute;top:2px;right:14px;color:#fff;background:var(--rose);width:20px;height:20px;border-radius:50%;font-size:.75rem;line-height:20px}
+.form{max-width:640px;margin:0 auto;background:var(--ivory);border:3px double var(--gold);box-shadow:0 0 0 8px var(--goldl),0 12px 24px rgba(40,50,60,.3);padding:1.8rem}
+.form label{display:block;font:500 .85rem 'Jost',sans-serif;margin:.9rem 0 .25rem}
+.form input,.form textarea{width:100%;border:1px solid #d9ccb9;border-radius:6px;padding:.6rem .8rem;font:1.05rem 'Cormorant Garamond',serif;background:#fff}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+#sel{min-height:2rem;font-style:italic}
+.send{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.note{font-size:.95rem;margin-top:.8rem;font-style:italic}
+#err{color:#b0334f;font:500 .9rem 'Jost',sans-serif;min-height:1.2rem;margin-top:.6rem}
+/* checkerboard floor in perspective */
+.floor{height:170px;overflow:hidden;perspective:260px;background:var(--ivory);border-top:5px solid var(--gold)}
+.floor div{height:420px;width:200%;margin-left:-50%;transform-origin:top;transform:rotateX(58deg);background:conic-gradient(var(--ink) 25%,#fff 0 50%,var(--ink) 0 75%,#fff 0) 0 0/70px 70px}
+footer{background:var(--ink);color:#f3e9da;text-align:center;padding:2.2rem 0}
+footer img{height:70px;background:var(--ivory);border-radius:12px;padding:6px}
+footer p{margin-top:.6rem}
+
+@media(max-width:640px){nav ul{gap:.8rem;font-size:.72rem}.row{grid-template-columns:1fr}.cabinet{border-radius:140px 140px 0 0}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="cornice"></div>
+<nav><div class="wrap">
+<a href="#top"><img src="images/logo.png" alt="Bake Down by Ishita Mehrotra"></a>
+<ul><li><a href="#about">About</a></li><li><a href="#gallery">Cakes</a></li><li><a href="#order">Order</a></li></ul>
+</div></nav>
+
+<header class="wall" id="top">
+
+<div class="alcove"><img src="images/logo.png" alt="Bake Down logo: a tiered cake topped with a pink heart"></div>
+<div class="shelfline"></div>
+<div class="hero-card"><h1 style="margin-top:0">A little sweetness for life’s <span class="script" style="font-size:1.25em">big moments</span></h1>
+<p>From intimate birthdays to grand celebrations, find something special for every occasion.</p>
+<a class="btn" href="#order">Order a cake</a></div>
+</header>
+<div class="cornice"></div>
+
+<section class="about" id="about">
+<div class="wrap">
+<h2>A little about our <span class="script" style="font-size:1.2em">kitchen</span></h2>
+<p>Every good celebration deserves a cake that feels personal. Bake Down began with Ishita’s love for baking and the joy of creating something special for the people who matter.</p>
+<p>What started in a home kitchen is now a little corner of sweetness, bringing thoughtfully made treats to celebrations across Lucknow.</p>
+<div class="badges"><span>100% eggless</span><span>Pure butter</span><span>No preservatives</span><span>Pre-order, 2 days notice</span><span>Lucknow</span></div>
+</div>
+</section>
+
+<section class="blue" id="gallery">
+<div class="wrap">
+<h2>The display case</h2>
+<p class="sub">A few recent celebrations from our kitchen</p>
+<div class="gallery">
+<figure><div class="frame"><img src="images/mumma50.jpg" alt="White floral cake with pink roses and a gold 50" loading="lazy"></div><figcaption>50th birthday</figcaption></figure>
+<figure><div class="frame"><img src="images/elsa.jpg" alt="Fondant Elsa and Olaf beside a blue ice castle" loading="lazy"></div><figcaption>Frozen castle</figcaption></figure>
+<figure><div class="frame"><img src="images/minnie.jpg" alt="Pink two-tier Minnie Mouse cake with ruffles" loading="lazy"></div><figcaption>Minnie Mouse</figcaption></figure>
+<figure><div class="frame"><img src="images/mundan.jpg" alt="Pastel two-tier mundan ceremony cake" loading="lazy"></div><figcaption>Mundan ceremony</figcaption></figure>
+<figure><div class="frame"><img src="images/babyshower.jpg" alt="Baby shower cake with a fondant baby peeking out of a gift box" loading="lazy"></div><figcaption>Baby shower</figcaption></figure>
+<figure><div class="frame"><img src="images/barbie.jpg" alt="Blue and pink Barbie birthday cake" loading="lazy"></div><figcaption>Barbie birthday</figcaption></figure>
+<figure><div class="frame"><img src="images/mario.jpg" alt="Mario and Yoshi cake with stars" loading="lazy"></div><figcaption>Mario and Yoshi</figcaption></figure>
+<figure><div class="frame"><img src="images/beer.jpg" alt="Beer mug cake with vintage 1983 label" loading="lazy"></div><figcaption>Vintage beer mug</figcaption></figure>
+</div>
+</div>
+</section>
+<div class="counter"></div><div class="front"></div>
+
+<section id="order" style="padding-bottom:0">
+<div class="wrap">
+<h2>Choose your treat</h2>
+<p class="sub">Take your pick from the shelves. Tap one or more, then fill in the card below.</p>
+<div class="cabinet"><div class="icons" id="icons" role="group" aria-label="Cake and bake choices"></div></div>
+</div>
+<div class="counter"></div>
+</section>
+
+<section class="blue">
+<div class="wrap">
+<div class="form">
+<h3 class="script" style="font-size:2rem;font-weight:400">Your order</h3>
+<div id="sel" aria-live="polite">Nothing picked yet.</div>
+<label for="name">Your name</label><input id="name" autocomplete="name">
+<div class="row">
+<div><label for="size">Weight or quantity</label><input id="size" placeholder="e.g. 1 kg, or 6 pieces"></div>
+<div><label for="date">Needed on</label><input id="date" type="date"></div>
+</div>
+<label for="msg">Message on cake, theme or other notes</label>
+<textarea id="msg" rows="3" placeholder="e.g. Happy Birthday Vanya, Barbie theme"></textarea>
+<div id="err" role="alert"></div>
+<div class="send">
+<button class="btn" id="wa" type="button">Send on WhatsApp</button>
+<a class="btn alt" id="ig" href="https://ig.me/m/bake.down" target="_blank" rel="noopener">Message on Instagram</a>
+</div>
+<p class="note">Orders need 2 days' notice. Ishita will confirm the price and details with you.</p>
+</div>
+</div>
+</section>
+
+<div class="floor" aria-hidden="true"><div></div></div>
+<footer>
+<img src="images/logo.png" alt="Bake Down">
+<p>A little sweetness, made with care.</p>
+<p style="font:.85rem 'Jost',sans-serif">Lucknow | 9415106348 | <a href="https://instagram.com/bake.down" target="_blank" rel="noopener">@bake.down</a></p>
+</footer>
+
+<script>
+// Change this to the bakery's real WhatsApp number (country code, no + or spaces)
+var WA="919415106348";
+// Each icon: name, cake body colour, frosting colour, topping
+var items=[
+["Custom cake","#f6c9d9","#fffaf5","custom"],
+["Chocolate truffle","#5b3524","#3a2118","cherry"],
+["Choco lava","#4a2a1c","#6b3a22","lava"],
+["Red velvet","#b3263f","#fff6ee","heart"],
+["Black forest","#4a2d22","#fffaf3","cherry"],
+["Butterscotch","#d9a441","#f3d58f","drip"],
+["Pineapple","#f5e29a","#fff7d6","pine"],
+["Mixed fruit","#f2c6a4","#fff2e6","berry"],
+["Chocolate mousse","#7a4a32","#c9a58a","berry"],
+["Fondant theme cake","#9fd3e6","#f6c9d9","star"],
+["Floral cake","#fffaf5","#f6c9d9","rose"],
+["Cupcakes","#e9b98a","#f6c9d9","cup"],
+["Brownies","#4a2a1c","#6b3a22","sq"],
+["Cookies","#d9a46a","#8a5a33","cookie"],
+["Party snacks","#e8b45a","#c78a2c","snack"],
+["Cheesecake","#fff0cf","#d9304f","slice"],
+["Tea cake","#c98a4b","#f8e3c0","loaf"],
+["Dessert jars","#6b3a22","#f6c9d9","jar"]
+];
+function icon(b,f,t){
+var s='<svg viewBox="0 0 64 64" aria-hidden="true">';
+if(t=="cup"){s+='<path d="M16 34h32l-5 20H21z" fill="'+b+'"/><path d="M14 34c0-12 10-18 18-18s18 6 18 18z" fill="'+f+'"/><circle cx="32" cy="14" r="4" fill="#d9304f"/>';}
+else if(t=="slice"){s+='<path d="M8 50h48v-6H8z" fill="#c98f55"/><path d="M8 44h48V26L8 18z" fill="'+b+'"/><path d="M8 18l48 8c-4 5-8 0-13 5s-9-1-14 3-9-3-14 1-5-3-7-2z" fill="'+f+'"/><circle cx="18" cy="14" r="5" fill="#d9304f"/><path d="M18 9l-2-3M18 9l3-2" stroke="#4f7a3a" stroke-width="2"/>';}
+else if(t=="loaf"){s+='<path d="M8 50V34c0-9 10-13 24-13s24 4 24 13v16z" fill="'+b+'"/><path d="M20 27v23M32 25v25M44 27v23" stroke="'+f+'" stroke-width="2" opacity=".7"/><circle cx="22" cy="24" r="1.6" fill="#fff"/><circle cx="36" cy="22" r="1.6" fill="#fff"/><circle cx="46" cy="26" r="1.6" fill="#fff"/>';}
+else if(t=="jar"){s+='<rect x="16" y="10" width="32" height="7" rx="2" fill="#b8935a"/><rect x="14" y="17" width="36" height="38" rx="9" fill="#fffdf8" stroke="#d8cdbb" stroke-width="2"/><path d="M16 26h32v9H16z" fill="'+f+'"/><path d="M16 35h32v8H16z" fill="'+b+'"/><path d="M16 43h32v4c0 5-4 7-9 7H25c-5 0-9-2-9-7z" fill="'+f+'"/><circle cx="32" cy="22" r="3" fill="#d9304f"/>';}
+else if(t=="sq"){s+='<rect x="10" y="22" width="44" height="26" rx="4" fill="'+b+'"/><rect x="10" y="22" width="44" height="8" rx="4" fill="'+f+'"/><path d="M20 38h8M36 40h8" stroke="#f6c9d9" stroke-width="3" stroke-linecap="round"/>';}
+else if(t=="cookie"){s+='<circle cx="32" cy="34" r="22" fill="'+b+'"/><circle cx="24" cy="28" r="4" fill="'+f+'"/><circle cx="38" cy="26" r="4" fill="'+f+'"/><circle cx="30" cy="42" r="4" fill="'+f+'"/><circle cx="42" cy="40" r="3" fill="'+f+'"/>';}
+else if(t=="snack"){s+='<path d="M10 42c0-14 12-22 22-22s22 8 22 22z" fill="'+b+'"/><path d="M10 42h44v6H10z" fill="'+f+'"/><path d="M22 30c4-4 8-4 12 0" stroke="#fff3cf" stroke-width="3" fill="none" stroke-linecap="round"/>';}
+else{
+s+='<ellipse cx="32" cy="52" rx="26" ry="5" fill="#e9dccb"/><rect x="12" y="30" width="40" height="22" rx="4" fill="'+b+'"/><rect x="12" y="38" width="40" height="3" fill="'+f+'" opacity=".8"/><path d="M10 30c0-6 6-8 22-8s22 2 22 8c0 3-4 4-6 2-2 4-6 4-8 0-2 5-6 5-8 0-2 5-6 4-8 0-2 4-6 4-8-1-2 2-6 1-6-1z" fill="'+f+'"/>';
+if(t=="cherry")s+='<circle cx="32" cy="18" r="5" fill="#d9304f"/><path d="M32 13q3-6 7-6" stroke="#4f7a3a" stroke-width="2" fill="none"/>';
+if(t=="heart")s+='<path d="M32 26l-8-8a5 5 0 017-7l1 1 1-1a5 5 0 017 7z" fill="#d9304f"/>';
+if(t=="lava")s+='<path d="M24 52v-8c0-4 3-4 3 0v8M38 52v-12c0-4 3-4 3 0v12" fill="'+f+'"/><circle cx="32" cy="24" r="3" fill="#f6c9d9"/>';
+if(t=="drip")s+='<path d="M18 32v8c0 3 4 3 4 0v-8M34 32v10c0 3 4 3 4 0V32M44 32v6c0 3 4 3 4 0v-6" fill="'+f+'"/><circle cx="30" cy="20" r="4" fill="#b48a4c"/>';
+if(t=="pine")s+='<path d="M32 22l-4-8 4 3 4-3z" fill="#5a8a3a"/><circle cx="32" cy="22" r="4" fill="#f2b632"/>';
+if(t=="berry")s+='<circle cx="26" cy="22" r="4" fill="#d9304f"/><circle cx="36" cy="21" r="4" fill="#5b4a8a"/><circle cx="31" cy="17" r="3" fill="#d9304f"/>';
+if(t=="star")s+='<path d="M32 10l3 7 7 1-5 5 1 7-6-4-6 4 1-7-5-5 7-1z" fill="#f2c94c"/>';
+if(t=="custom")s+='<path d="M32 26l-8-8a5 5 0 017-7l1 1 1-1a5 5 0 017 7z" fill="#d9779b"/><path d="M12 14v8M8 18h8M52 10v6M49 13h6" stroke="#b8935a" stroke-width="2.5" stroke-linecap="round"/>';
+if(t=="rose")s+='<circle cx="26" cy="22" r="6" fill="#e8749a"/><circle cx="38" cy="22" r="5" fill="#f2a1bb"/><circle cx="32" cy="16" r="5" fill="#e8749a"/><path d="M22 24q-6 0-8-4M42 24q6 0 8-4" stroke="#5a8a3a" stroke-width="3" fill="none"/>';
+}
+return s+'</svg>';
+}
+var picked={},box=document.getElementById("icons");
+items.forEach(function(it){
+var b=document.createElement("button");
+b.type="button";b.className="icon";b.setAttribute("aria-pressed","false");
+b.innerHTML=icon(it[1],it[2],it[3])+it[0];
+b.onclick=function(){
+picked[it[0]]=!picked[it[0]];
+b.setAttribute("aria-pressed",picked[it[0]]);
+show();
+};
+box.appendChild(b);
+});
+function list(){return Object.keys(picked).filter(function(k){return picked[k]})}
+function show(){
+var l=list();
+document.getElementById("sel").textContent=l.length?l.join(", "):"Nothing picked yet.";
+}
+var d=document.getElementById("date"),t=new Date();
+t.setDate(t.getDate()+2);
+d.min=t.toISOString().slice(0,10);
+document.getElementById("wa").onclick=function(){
+var l=list(),n=document.getElementById("name").value.trim(),e=document.getElementById("err");
+if(!l.length){e.textContent="Pick at least one cake or bake above.";return}
+if(!n){e.textContent="Add your name so we know who to reply to.";return}
+if(!d.value){e.textContent="Pick a date at least 2 days from today.";return}
+if(d.value<d.min){e.textContent="We need 2 days' notice. Pick a later date.";return}
+e.textContent="";
+var m="Hi Bake Down! I'd like to order:\n"+l.join(", ")+
+"\nSize/quantity: "+(document.getElementById("size").value||"not sure yet")+
+"\nNeeded on: "+d.value+
+"\nNotes: "+(document.getElementById("msg").value||"none")+
+"\nName: "+n;
+window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(m),"_blank");
+};
+</script>
+</body>
+</html>
